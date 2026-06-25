@@ -1,0 +1,77 @@
+body {
+    background-color: #547d73a9;
+}
+
+header h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+    align-content: center;
+    color: #4a2727;
+}
+
+header h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: #480b0ba9;
+    font-size: 30px;
+    font-style: italic;
+}
+
+header p {
+    font-family: Helvetica, sans-serif, Arial;
+    font-weight: 500;
+    font-size: 16px;
+    color: rgb(94, 43, 14);
+    font-style:oblique
+}
+
+.hero h2 {
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+     font-weight: bolder;
+     font-size: 30px;
+}
+
+.hero p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+hr {
+    width: auto;
+    border-radius: 1%;
+    border-color: black;
+}
+
+.hero a {
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+    letter-spacing:1px;
+    transition: all 0.5s ease;
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 6px;
+    background: #b17a21;
+}
+
+.hero a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgb(0, 0, 0);
+    color: rgb(30, 50, 50);
+    background-color: rgb(141, 141, 33);
+}
+
+.hero a::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #f9a825;
+  transition: width 1.5s;
+}
+
+.hero a:hover::after {
+  width: 100%;
+}
