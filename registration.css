@@ -1,0 +1,176 @@
+body {
+    background: linear-gradient(135deg, #3e7a76, #ffffff);
+}
+
+header h1 {
+    text-align: center;
+    color: #4a2727;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.freetrial-form {
+    max-width: 750px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.freetrial-form h2 {
+    text-align: center;
+    color: #1a237e;
+    margin-bottom: 24px;
+    font-size: 28px;
+}
+
+.freetrial-form label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+    color: #4a2727;
+}
+
+.freetrial-form input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.freetrial-form input:focus {
+    outline: none;
+    border-color: #00b894;
+    box-shadow: 0 0 0 3px rgba(0,184,148,0.15);
+}
+
+.checkbox-group {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 16px;
+    background: #f5f5f5;
+    padding: 16px;
+    border-radius: 10px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    font-size: 14px;
+    color: #333;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin: 0;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    background: #b17a21;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #8d8d21;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.freetrial-form input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    border: 2px solid #3e7a76;
+    border-radius: 10px;
+    font-size: 15px;
+    box-sizing: border-box;
+    background: #f4faf9;
+    color: #1a2d2b;
+    transition: all 0.3s ease;
+}
+
+.freetrial-form input:focus {
+    outline: none;
+    border-color: #f9a825;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(249,168,37,0.2);
+}
+
+.checkbox-group {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+    background: #eaf4f2;
+    padding: 18px;
+    border-radius: 12px;
+    border: 2px solid #3e7a76;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    font-size: 14px;
+    color: #1a2d2b;
+    padding: 6px 10px;
+    border-radius: 8px;
+    transition: background 0.2s ease;
+}
+
+.checkbox-group label:hover {
+    background: #d3e8e5;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin: 0;
+    accent-color: #3e7a76;
+}
+
+.freetrial-form input[type="text"],
+.freetrial-form input[type="email"],
+.freetrial-form input[type="tel"],
+.freetrial-form input[type="number"] {
+    background: #52a494;
+        padding: 14px 16px;
+    margin-bottom: 20px;
+}
+
+button {
+    margin-top: 16px;
+}
+
+
+.checkbox-group label {
+    margin-bottom: 4px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1a2d2b;
+    color: #eee;
+    font-size: 13px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 4px 0;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student ID Card</title>
+    <link rel="stylesheet" href="id.css">
+    <link rel="icon" type="image/x-icon" sizes="128x128" href="RA.ico">
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="frontpage.html">Home</a></li>
+            <li><a href="subjects.html">View subjects</a></li>
+            <li><a href="rules.html">View Rules</a></li>
+        </ul>
+    </nav>
+    <h1>Your Student ID</h1>
+</header>
+
+<div class="id-flipper" id="idFlipper">
+  <div class="id-flip-inner">
+
+    <div class="id-card id-front">
+      <img id="id-photo">
+      <h2 id="id-name"></h2>
+      <p class="id-number" id="id-id"></p>
+
+      <div class="id-subjects">
+        <h3>Enrolled Subjects</h3>
+        <ul id="id-subjects-list"></ul>
+      </div>
+
+      <a href="frontpage.html" class="id-link-btn">Visit Rahman's Academy</a>
+    </div>
+
+    <div class="id-card id-back">
+      <h3>Rahman's Academy</h3>
+
+      <div class="id-back-info">
+        <p>📞 <span id="id-back-phone"></span></p>
+        <p>📧 <span id="id-back-email"></span></p>
+        <p>📍 <span id="id-back-address"></span></p>
+        <p>🎓 <span id="id-back-grade"></span></p>
+        <p>📅 Issued: <span id="id-issue-date"></span></p>
+        <p>⏳ Valid Until: <span id="id-valid-date"></span></p>
+      </div>
+
+      <p class="id-note">Present this card at every session.</p>
+    </div>
+
+  </div>
+</div>
+
+<p class="flip-hint">Click the card to flip it</p>
+
+<footer>
+  <p>© 2026 Rahman's Academy. All rights reserved.</p>
+  <p>Dhanmondi, Dhaka | +880 1694 12345 | info@rahmansacademy.com</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

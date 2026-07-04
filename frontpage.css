@@ -1,5 +1,5 @@
 body {
-    background-color: #547d73a9;
+    background-color: #8fb0a7;
 }
 
 header h1 {
@@ -74,4 +74,83 @@ hr {
 
 .hero a:hover::after {
   width: 100%;
+}
+
+.stats-bar {
+  display: flex;
+  justify-content: space-around;
+  background: #547d73a9;
+  padding: 30px 40px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.stats-bar:hover {
+  background: #547d73;
+  transform: scale(1.02);
+  box-shadow: 0 6px 16px rgb(26, 26, 26);
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat h2 {
+  font-size: 40px;
+  color: #f9a825;
+  margin: 0;
+}
+
+.stat p {
+  font-size: 14px;
+  color: white;
+  margin: 6px 0 0 0;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.about img {
+  width: 250px;
+  height: 250px;
+  padding-top: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.about p {
+  align-items: flex-start;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: #4a2727;
+}
+
+.contact {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contact h2 {
+    color: #4a2727;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin: 6px 0;
+    color: #333;
+    font-size: 16px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1a2d2b;
+    color: #eee;
+    font-size: 13px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 4px 0;
 }

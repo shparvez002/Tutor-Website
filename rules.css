@@ -1,0 +1,95 @@
+body {
+    background: #1e2d2b;
+}
+
+header h1 {
+    text-align: center;
+    color: #4a2727;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+nav {
+    background: #1a2d2b;
+    padding: 14px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    letter-spacing: 1px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background: #3e7a76;
+    color: #f9a825;
+}
+
+.registration-form {
+    max-width: 800px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.registration-form h3 {
+    color: #1a237e;
+    border-bottom: 2px solid #3e7a76;
+    padding-bottom: 8px;
+    margin-top: 30px;
+    margin-bottom: 16px;
+}
+
+.registration-form h3:first-child {
+    margin-top: 0;
+}
+
+.registration-form ol {
+    padding-left: 0px;
+    list-style-position: inside;
+}
+
+.registration-form li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+    color: #1a2d2b;
+    font-size: 15px;
+    padding: 10px 14px;
+    background: #eaf4f2;
+    border-left: 3px solid #3e7a76;
+    border-radius: 6px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.registration-form li:hover {
+    transform: translateY(6px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1a2d2b;
+    color: #eee;
+    font-size: 13px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 4px 0;
+}

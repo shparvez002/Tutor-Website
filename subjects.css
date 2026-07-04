@@ -1,0 +1,229 @@
+body {
+    background: linear-gradient(135deg, #3e7a76, #ffffff);
+}
+
+hr {
+    border: 1px solid #000;
+}
+
+nav {
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    font-size: 18px;
+    border: 2px solid #000;
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgb(0, 0, 0);
+}
+
+nav ul li a:hover {
+    color: #fff;
+    background-color: #000;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgb(0, 0, 0);
+}
+
+nav ul li a::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background-color: #000;
+    transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+nav ul li a.active {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+nav ul li a.active::after {
+    width: 100%;
+}
+
+.subjects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 20px;
+    margin: 0 auto;
+    align-items: center;
+    max-width: 1200px;
+}
+
+.subjectcard {
+    background-color: #fff;
+    border: 2px solid #000;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 320px;
+     animation: fadeIn .5s ease;
+     cursor: pointer;
+     border-top: 6px solid #00b894;
+     border-bottom: 6px solid #00b894;
+     border-left: 6px solid #00b894;
+     border-right: 6px solid #00b894;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.subjectcard:hover {
+    transform: translateY(-8px) rotate(1deg);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.subjects h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #000;
+    grid-column: 1 / -1;
+}
+
+.subjectcard h2 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.subjectcard h3 {
+    margin: 10px 0;
+}
+
+.subjectcard p {
+    line-height: 1.6;
+    font-size: 16px;
+    color: #333;
+    font-weight: bold;
+}
+
+.price {
+    display: inline-block;
+    background: #e8f5e9;
+    color: #008040;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 15px;
+    border: 1px solid #00b894;
+}
+
+.combo {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.combo h1 {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.combos {
+    background-color: #fff;
+    border: 2px solid #000;
+    border-top: 6px solid #008040;
+    border-bottom: 6px solid #008040;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.combos:hover {
+    transform: translateY(-8px) rotate(-1deg);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+.combos h2 {
+    margin-top: 0;
+}
+
+.price1 {
+    display: inline-block;
+    background: #e8f5e9;
+    color: #008040;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 15px;
+    border: 1px solid #00b894;
+}
+
+.combos:last-child {
+    grid-column: 1 / -1;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.subjectcard, .combos {
+    position: relative;
+}
+
+.popular {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    background: #f9a825;
+    color: #000;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1a2d2b;
+    color: #eee;
+    font-size: 13px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 4px 0;
+}
