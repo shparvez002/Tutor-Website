@@ -8,8 +8,8 @@ header h1 {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
-.freetrial-form {
-    max-width: 750px;
+.registration-form {
+    max-width: 800px;
     margin: 30px auto;
     background: #fff;
     padding: 40px 50px;
@@ -17,21 +17,21 @@ header h1 {
     box-shadow: 0 8px 24px rgba(0,0,0,0.15);
 }
 
-.freetrial-form h2 {
+.registration-form h2 {
     text-align: center;
     color: #1a237e;
     margin-bottom: 24px;
     font-size: 28px;
 }
 
-.freetrial-form label {
+.registration-form label {
     font-weight: bold;
     display: block;
     margin-bottom: 6px;
     color: #4a2727;
 }
 
-.freetrial-form input {
+.registration-form input {
     width: 100%;
     padding: 12px 14px;
     margin-bottom: 16px;
@@ -41,7 +41,7 @@ header h1 {
     box-sizing: border-box;
 }
 
-.freetrial-form input:focus {
+.registration-form input:focus {
     outline: none;
     border-color: #00b894;
     box-shadow: 0 0 0 3px rgba(0,184,148,0.15);
@@ -91,7 +91,7 @@ button:hover {
     box-shadow: 0 6px 16px rgba(0,0,0,0.2);
 }
 
-.freetrial-form input {
+.registration-form input {
     width: 100%;
     padding: 12px 14px;
     margin-bottom: 16px;
@@ -104,7 +104,7 @@ button:hover {
     transition: all 0.3s ease;
 }
 
-.freetrial-form input:focus {
+.registration-form input:focus {
     outline: none;
     border-color: #f9a825;
     background: #fff;
@@ -144,10 +144,10 @@ button:hover {
     accent-color: #3e7a76;
 }
 
-.freetrial-form input[type="text"],
-.freetrial-form input[type="email"],
-.freetrial-form input[type="tel"],
-.freetrial-form input[type="number"] {
+.registration-form input[type="text"],
+.registration-form input[type="email"],
+.registration-form input[type="tel"],
+.registration-form input[type="number"] {
     background: #52a494;
         padding: 14px 16px;
     margin-bottom: 20px;
@@ -173,4 +173,36 @@ footer {
 
 footer p {
     margin: 4px 0;
+}
+
+nav {
+    background: #1a2d2b;
+    padding: 14px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    letter-spacing: 1px;
+
+    padding: 8px 16px;
+    border-radius: 6px;
+
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    background: #3e7a76;
+    color: #f9a825;
 }

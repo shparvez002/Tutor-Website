@@ -45,6 +45,20 @@ nav ul li a:hover {
     padding: 40px 50px;
     border-radius: 16px;
     box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+
+    animation: fadeUp 0.7s ease-out;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .registration-form h3 {
@@ -53,6 +67,20 @@ nav ul li a:hover {
     padding-bottom: 8px;
     margin-top: 30px;
     margin-bottom: 16px;
+
+    animation: slideRight .7s ease-out;
+}
+
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
 
 .registration-form h3:first-child {
@@ -60,25 +88,84 @@ nav ul li a:hover {
 }
 
 .registration-form ol {
-    padding-left: 0px;
-    list-style-position: inside;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    counter-reset: rules;
 }
 
 .registration-form li {
+    counter-increment: rules;
+    position: relative;
+    padding: 14px 14px 14px 65px;
     margin-bottom: 12px;
     line-height: 1.6;
     color: #1a2d2b;
     font-size: 15px;
-    padding: 10px 14px;
     background: #eaf4f2;
     border-left: 3px solid #3e7a76;
     border-radius: 6px;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    animation: ruleFade 0.5s ease-out forwards;
+    opacity: 0;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-left-color 0.3s ease,
+        background-color 0.3s ease;
+}
+@keyframes ruleFade {
+    from {
+        opacity: 0;
+        transform: translateX(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
 
+.registration-form li::before {
+    content: counter(rules);
+
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #3e7a76;
+    color: white;
+
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.registration-form ol li:nth-child(1) { animation-delay: 0.1s; }
+.registration-form ol li:nth-child(2) { animation-delay: 0.2s; }
+.registration-form ol li:nth-child(3) { animation-delay: 0.3s; }
+.registration-form ol li:nth-child(4) { animation-delay: 0.4s; }
+.registration-form ol li:nth-child(5) { animation-delay: 0.5s; }
+.registration-form ol li:nth-child(6) { animation-delay: 0.6s; }
+.registration-form ol li:nth-child(7) { animation-delay: 0.7s; }
+.registration-form ol li:nth-child(8) { animation-delay: 0.8s; }
+.registration-form ol li:nth-child(9) { animation-delay: 0.9s; }
+.registration-form ol li:nth-child(10) { animation-delay: 1s; }
+
 .registration-form li:hover {
-    transform: translateY(6px);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transform: translateX(8px);
+    border-left-color: #f9a825;
+    background: #f4faf9;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
 }
 
 footer {
@@ -92,4 +179,41 @@ footer {
 
 footer p {
     margin: 4px 0;
+}
+
+.download-rules {
+    text-align: center;
+    background: #eaf4f2;
+    padding: 25px;
+    margin: 40px auto;
+    border-radius: 15px;
+    border: 3px solid #3e7a76;
+    max-width: 600px;
+}
+
+.download-rules h3 {
+    color: #1a237e;
+    font-size: 24px;
+}
+
+.download-rules p {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.download-rules a {
+    display: inline-block;
+    background: #b17a21;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.download-rules a:hover {
+    background: #8d8d21;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
 }
