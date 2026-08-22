@@ -1,0 +1,382 @@
+/* ===========================
+   GENERAL
+=========================== */
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#8fb0a7,#ffffff);
+    color:#222;
+}
+
+hr{
+    border:1px solid #000;
+    margin:35px 0;
+}
+
+/* ===========================
+   NAVIGATION
+=========================== */
+
+nav{
+    padding:15px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#000;
+    font-weight:bold;
+    border:2px solid #000;
+    padding:10px 20px;
+    border-radius:8px;
+    transition:.3s;
+    background:white;
+}
+
+nav ul li a:hover{
+    background:#000;
+    color:white;
+    transform:translateY(-3px);
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:42px;
+    color:#4a2727;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+    color:#444;
+}
+
+/* ===========================
+   MAIN LAYOUT
+=========================== */
+
+.calculator-container{
+    display:grid;
+    grid-template-columns:1fr 420px;
+    gap:40px;
+    max-width:1400px;
+    margin:auto;
+    padding:20px;
+}
+
+/* ===========================
+   FORM
+=========================== */
+
+.calculator-form{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.calculator-form h2{
+    color:#3e7a76;
+}
+
+.calculator-form label{
+    display:block;
+    margin:10px 0;
+    font-weight:bold;
+}
+
+.calculator-form input[type="number"]{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:2px solid #3e7a76;
+    margin-bottom:20px;
+    font-size:16px;
+}
+
+.calculator-form select{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:2px solid #3e7a76;
+    font-size:16px;
+    margin-bottom:20px;
+}
+
+.calculator-form button{
+    padding:12px 20px;
+    margin-right:10px;
+    margin-top:10px;
+    border:none;
+    border-radius:8px;
+    background:#b17a21;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.calculator-form button:hover{
+    background:#8d8d21;
+    transform:translateY(-3px);
+}
+
+/* ===========================
+   SUBJECT GRID
+=========================== */
+
+.subjects-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+}
+
+.subjects-grid label{
+    background:#eaf4f2;
+    padding:12px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.subjects-grid label:hover{
+    background:#cfe9e4;
+}
+
+.subjects-grid input{
+    margin-right:8px;
+}
+
+/* ===========================
+   SUMMARY
+=========================== */
+
+.summary{
+    position:sticky;
+    top:25px;
+    height:fit-content;
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.summary h2{
+    color:#3e7a76;
+}
+
+.summary p{
+    font-size:17px;
+    margin:14px 0;
+}
+
+.summary span{
+    color:#b17a21;
+    font-weight:bold;
+}
+
+.summary h2:last-of-type{
+    color:#008040;
+}
+
+#savingBox{
+    margin-top:20px;
+    background:#e8f5e9;
+    border-left:5px solid #00b894;
+    padding:15px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+/* ===========================
+   COMPARISON
+=========================== */
+
+.comparison{
+    max-width:1200px;
+    margin:auto;
+    text-align:center;
+}
+
+.comparison h2{
+    margin-bottom:25px;
+}
+
+.comparison{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.comparison-card{
+    width:260px;
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 18px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.comparison-card:hover{
+    transform:translateY(-8px);
+}
+
+.comparison-card h3{
+    color:#3e7a76;
+}
+
+.comparison-card p{
+    font-size:28px;
+    color:#008040;
+    font-weight:bold;
+}
+
+/* ===========================
+   RECOMMENDATION
+=========================== */
+
+.recommendation{
+    max-width:1000px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 8px 18px rgba(0,0,0,.15);
+}
+
+.recommendation h2{
+    color:#3e7a76;
+}
+
+/* ===========================
+   INCLUDED
+=========================== */
+
+.included{
+    max-width:1000px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 8px 18px rgba(0,0,0,.15);
+}
+
+.included h2{
+    color:#3e7a76;
+}
+
+.included ul{
+    columns:2;
+    line-height:2;
+    font-size:17px;
+}
+
+/* ===========================
+   PAYMENT
+=========================== */
+
+.payment{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:18px;
+    box-shadow:0 8px 18px rgba(0,0,0,.15);
+}
+
+.payment h2{
+    color:#3e7a76;
+}
+
+.payment p{
+    font-size:20px;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.buttons{
+    text-align:center;
+    margin:40px;
+}
+
+.buttons button{
+    padding:16px 32px;
+    font-size:18px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background:#b17a21;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.buttons button:hover{
+    background:#8d8d21;
+    transform:translateY(-4px);
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    text-align:center;
+    background:#1a2d2b;
+    color:white;
+    padding:25px;
+    margin-top:50px;
+}
+
+footer p{
+    margin:5px;
+}
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+
+.calculator-form,
+.summary,
+.comparison-card,
+.recommendation,
+.included,
+.payment{
+    animation:fadeUp .7s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}

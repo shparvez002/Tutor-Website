@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuition Fee Calculator</title>
+
+    <link rel="stylesheet" href="calculator.css">
+    <link rel="icon" type="image/x-icon" href="RA.ico">
+</head>
+<body>
+
+<header>
+
+    <nav>
+        <ul>
+            <li><a href="frontpage.html">Home</a></li>
+            <li><a href="subjects.html">Subjects</a></li>
+            <li><a href="rules.html">Rules</a></li>
+            <li><a href="registration.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <h1>Rahman's Academy Tuition Fee Calculator</h1>
+    <p>Estimate your monthly tuition fees instantly.</p>
+
+</header>
+
+<hr>
+
+<div class="calculator-container">
+
+    <div class="calculator-form">
+
+        <h2>Select Subjects</h2>
+
+        <div class="subjects-grid">
+
+            <label><input type="checkbox" value="Mathematics"> Mathematics</label>
+            <label><input type="checkbox" value="Physics"> Physics</label>
+            <label><input type="checkbox" value="Chemistry"> Chemistry</label>
+            <label><input type="checkbox" value="Biology"> Biology</label>
+            <label><input type="checkbox" value="Computer Science"> Computer Science</label>
+            <label><input type="checkbox" value="English Language"> English Language</label>
+            <label><input type="checkbox" value="Additional Mathematics"> Additional Mathematics</label>
+            <label><input type="checkbox" value="Accounting"> Accounting</label>
+            <label><input type="checkbox" value="Business Studies"> Business Studies</label>
+            <label><input type="checkbox" value="Economics / Enterprise"> Economics / Enterprise</label>
+            <label><input type="checkbox" value="Psychology"> Psychology</label>
+            <label><input type="checkbox" value="Combined Science"> Combined Science</label>
+
+        </div>
+
+        <br>
+
+        <button type="button" id="selectAll">
+            Select All
+        </button>
+
+        <button type="button" id="clearAll">
+            Clear Selection
+        </button>
+
+        <hr>
+
+        <h2>Combo Package</h2>
+
+        <select id="combo">
+
+            <option value="none">No Combo</option>
+            <option value="science">Science Combo</option>
+            <option value="commerce">Commerce Combo</option>
+            <option value="sciencecommerce">Science + Commerce Combo</option>
+            <option value="engineering">Engineering Combo</option>
+            <option value="all">All Subjects</option>
+
+        </select>
+
+        <hr>
+
+        <h2>Lesson Type</h2>
+
+        <label>
+            <input type="radio" name="lesson" value="125" checked>
+            One-to-One (৳125/hr)
+        </label>
+
+        <br><br>
+
+        <label>
+            <input type="radio" name="lesson" value="90">
+            Group Class (৳90/hr)
+        </label>
+
+        <hr>
+
+        <h2>Class Schedule</h2>
+
+        <label>
+            Days Per Week
+        </label>
+
+        <input
+            type="number"
+            id="days"
+            min="1"
+            max="5"
+            value="3">
+
+        <label>
+            Hours Per Session
+        </label>
+
+        <input
+            type="number"
+            id="hours"
+            min="1"
+            max="5"
+            step="0.5"
+            value="2">
+
+        <label>
+            Weeks Per Month
+        </label>
+
+        <input
+            type="number"
+            id="weeks"
+            min="4"
+            max="5"
+            value="4">
+
+    </div>
+
+
+
+    <div class="summary">
+
+        <h2>Fee Summary</h2>
+
+        <p><strong>Subjects Selected:</strong> <span id="subjectCount">0</span></p>
+
+        <p><strong>Hourly Rate:</strong> ৳<span id="hourlyRate">125</span></p>
+
+        <p><strong>Days Per Week:</strong> <span id="summaryDays">3</span></p>
+
+        <p><strong>Hours Per Session:</strong> <span id="summaryHours">2</span></p>
+
+        <p><strong>Weeks Per Month:</strong> <span id="summaryWeeks">4</span></p>
+
+        <p><strong>Total Monthly Hours:</strong> <span id="monthlyHours">24</span></p>
+
+        <hr>
+
+        <p><strong>Subtotal:</strong> ৳<span id="subtotal">3000</span></p>
+
+        <p><strong>Discount:</strong> ৳<span id="discount">0</span></p>
+
+        <h2>
+            Final Total:
+            ৳<span id="finalTotal">3000</span>
+        </h2>
+
+        <div id="savingBox">
+
+            No discount applied.
+
+        </div>
+
+    </div>
+
+</div>
+
+<hr>
+
+<div class="comparison">
+
+    <h2>Price Comparison</h2>
+
+    <div class="comparison-card">
+
+        <h3>Individual Price</h3>
+
+        <p id="individualPrice">৳3000</p>
+
+    </div>
+
+    <div class="comparison-card">
+
+        <h3>Combo Price</h3>
+
+        <p id="comboPrice">৳3000</p>
+
+    </div>
+
+    <div class="comparison-card">
+
+        <h3>You Save</h3>
+
+        <p id="savedAmount">৳0</p>
+
+    </div>
+
+</div>
+
+<hr>
+
+<div class="recommendation">
+
+    <h2>Recommended Study Time</h2>
+
+    <p id="recommendText">
+        Select subjects to receive a recommendation.
+    </p>
+
+</div>
+
+<hr>
+
+<div class="included">
+
+    <h2>Included With Every Student</h2>
+
+    <ul>
+
+        <li>✔ Printed Notes</li>
+
+        <li>✔ Google Drive Resources</li>
+
+        <li>✔ Homework Checking</li>
+
+        <li>✔ Monthly Progress Report</li>
+
+        <li>✔ Mock Examinations</li>
+
+        <li>✔ WhatsApp Support</li>
+
+    </ul>
+
+</div>
+
+<hr>
+
+<div class="payment">
+
+    <h2>Accepted Payment Methods</h2>
+
+    <p>📱 bKash</p>
+    <p>💳 Debit / Credit Card</p>
+    <p>🏦 Bank Transfer</p>
+
+</div>
+
+<hr>
+
+<div class="buttons">
+
+    <button id="downloadEstimate">
+        Download Fee Estimate
+    </button>
+
+    <a href="registration.html">
+        <button>
+            Register Now
+        </button>
+    </a>
+
+</div>
+
+<footer>
+
+    <p>© 2026 Rahman's Academy. All rights reserved.</p>
+
+    <p>
+        Dhanmondi, Dhaka |
+        +880 1694 12345 |
+        info@rahmansacademy.com
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -13,6 +13,8 @@
             <ul>
                 <li><a href="frontpage.html">Home</a></li>
                 <li><a href="subjects.html">View subjects</a></li>
+                <li><a href="calculator.html">Calculate Fees</a>
+                </li>
             </ul>
         </nav>
         <h1>Book a Free Trial</h1>
@@ -76,6 +78,28 @@
 <label>Preferred Time:</label>
             <input type="text" name="preferredtime"><br>
  
+<hr>
+
+<h3>Student Signature</h3>
+
+<p>Please sign inside the box below.</p>
+
+<canvas id="signature-pad" width="500" height="180"></canvas>
+
+<br><br>
+
+<button type="button" id="clear-signature">
+    Clear Signature
+</button>
+
+<button type="button" id="confirm-signature">
+    Confirm Signature
+</button>
+
+<p id="signature-date"></p>
+
+<input type="hidden" name="signature" id="signature-data">
+
            <button type="submit">Register</button>
         </form>
     </div>
